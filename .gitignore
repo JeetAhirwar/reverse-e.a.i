@@ -1,0 +1,11 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# REA runtime output (evidence, captures, caches)
+.rea/
+*.rea.backup
+
+# OS junk
+.DS_Store
+Thumbs.db
